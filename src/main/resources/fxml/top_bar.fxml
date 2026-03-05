@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.HBox?>
+
+<HBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.demo1.controllers.TopBarController"
+      spacing="10" style="-fx-padding: 10; -fx-background-color: #f0f0f0;">
+
+    <Button text="New Knowledge Node" onAction="#handleNewKnowledgeNode" />
+    <Button text="New QType Node" onAction="#handleNewQTypeNode" />
+    <Button text="Save" onAction="#handleSave"/>
+    <Button text="Load" onAction="#handleLoad"/>
+</HBox>
